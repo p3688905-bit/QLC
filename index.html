@@ -1,0 +1,1057 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>清代文學互動學習書房｜清代文學綱要・清代散文概論</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/ma-shan-zheng@5/chinese-traditional-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-tc@5/chinese-traditional-400.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-tc@5/chinese-traditional-700.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/noto-serif-tc@5/chinese-traditional-900.css">
+<style>
+:root{
+  --paper:#f4eede;
+  --paper-2:#fbf7ec;
+  --paper-3:#ede3cd;
+  --ink:#26241f;
+  --ink-soft:#5c564a;
+  --line:#d9cbab;
+  --cinnabar:#a63a2b;
+  --cinnabar-d:#872a1e;
+  --jade:#3e6b58;
+  --indigo:#3c5a78;
+  --gold:#a5842f;
+  --shadow:0 6px 24px rgba(60,45,20,.12);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Noto Serif TC',serif;
+  background:var(--paper);
+  color:var(--ink);
+  line-height:1.85;
+  overflow-x:hidden;
+}
+body::before{
+  content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.55;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3CfeColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.36 0 0 0 0 0.26 0 0 0 0.05 0'/%3E%3C/filter%3E%3Crect width='180' height='180' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+main,header,footer,nav{position:relative;z-index:1}
+::selection{background:var(--cinnabar);color:#fff}
+h1,h2,h3,.callig{font-family:'Ma Shan Zheng','Noto Serif TC',serif;font-weight:400}
+img{max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font-family:'Noto Serif TC',serif;cursor:pointer}
+.hidden{display:none!important}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+
+/* ---------- progress & nav ---------- */
+#progress{position:fixed;top:0;left:0;height:4px;width:0;background:linear-gradient(90deg,var(--cinnabar),var(--gold));z-index:60}
+nav{position:sticky;top:0;z-index:50;background:rgba(244,238,222,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);transition:box-shadow .3s}
+nav.scrolled{box-shadow:0 4px 18px rgba(60,45,20,.15)}
+.nav-inner{max-width:1120px;margin:0 auto;padding:10px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{display:flex;align-items:center;gap:10px}
+.brand-seal{width:38px;height:38px;background:var(--cinnabar);color:#fff;font-family:'Ma Shan Zheng';font-size:22px;display:flex;align-items:center;justify-content:center;border-radius:6px;transform:rotate(-4deg);box-shadow:inset 0 0 0 2px rgba(255,255,255,.4),0 3px 8px rgba(135,42,30,.35)}
+.brand-txt{font-weight:900;font-size:17px;letter-spacing:2px;line-height:1.2}
+.brand-txt small{display:block;font-size:10px;font-weight:400;color:var(--ink-soft);letter-spacing:3px}
+.nav-links{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none}
+.nav-links::-webkit-scrollbar{display:none}
+.nav-link{padding:8px 13px;font-size:14.5px;letter-spacing:2px;color:var(--ink-soft);border-radius:6px;white-space:nowrap;transition:.25s;position:relative}
+.nav-link:hover{color:var(--cinnabar);background:rgba(166,58,43,.08)}
+.nav-link.active{color:var(--cinnabar);font-weight:700}
+.nav-link.active::after{content:"";position:absolute;left:13px;right:13px;bottom:3px;height:2px;background:var(--cinnabar);border-radius:2px}
+
+/* ---------- hero ---------- */
+header#home{min-height:92vh;display:flex;align-items:center;position:relative;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:url('https://image.qwenlm.ai/public_source/1c6f5f80-d44b-40f6-91e3-30765ba18bd2/14b070c54-23f6-4635-a35e-2ab96da92502.png') center/cover no-repeat;filter:saturate(.9)}
+.hero-veil{position:absolute;inset:0;background:linear-gradient(180deg,rgba(244,238,222,.55) 0%,rgba(244,238,222,.25) 40%,rgba(244,238,222,.92) 100%)}
+.hero-inner{position:relative;max-width:1120px;margin:0 auto;padding:120px 22px 90px;width:100%}
+.hero-kicker{display:inline-flex;align-items:center;gap:10px;font-size:13px;letter-spacing:5px;color:var(--cinnabar);border:1px solid rgba(166,58,43,.45);padding:6px 14px;border-radius:999px;background:rgba(251,247,236,.75);margin-bottom:22px}
+.hero-title{font-size:clamp(52px,9vw,104px);line-height:1.15;letter-spacing:8px;color:var(--ink);text-shadow:0 2px 0 rgba(251,247,236,.6)}
+.hero-title em{font-style:normal;color:var(--cinnabar)}
+.hero-sub{font-size:clamp(15px,2.2vw,20px);letter-spacing:4px;color:var(--ink-soft);margin-top:14px}
+.hero-desc{max-width:640px;margin-top:18px;font-size:15px;color:var(--ink-soft);background:rgba(251,247,236,.7);border-left:3px solid var(--cinnabar);padding:12px 16px;border-radius:0 8px 8px 0}
+.hero-stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.stat-chip{background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:7px 16px;font-size:13.5px;letter-spacing:1px;box-shadow:var(--shadow)}
+.stat-chip b{color:var(--cinnabar);font-size:16px;margin-right:4px}
+.hero-cta{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 30px;border-radius:999px;font-size:15px;letter-spacing:3px;border:1px solid transparent;transition:.25s;font-weight:700}
+.btn.primary{background:var(--cinnabar);color:#fff;box-shadow:0 6px 18px rgba(135,42,30,.35)}
+.btn.primary:hover{background:var(--cinnabar-d);transform:translateY(-2px)}
+.btn.ghost{border-color:var(--ink-soft);color:var(--ink-soft);background:rgba(251,247,236,.7)}
+.btn.ghost:hover{border-color:var(--cinnabar);color:var(--cinnabar);transform:translateY(-2px)}
+.hero-vertical{position:absolute;right:26px;top:110px;writing-mode:vertical-rl;font-family:'Ma Shan Zheng';font-size:26px;letter-spacing:10px;color:rgba(38,36,31,.55);user-select:none}
+.hero-seal{position:absolute;right:22px;bottom:110px;width:56px;height:56px;background:var(--cinnabar);color:#fff;font-family:'Ma Shan Zheng';font-size:26px;display:flex;align-items:center;justify-content:center;border-radius:8px;transform:rotate(-5deg);box-shadow:inset 0 0 0 3px rgba(255,255,255,.4),0 6px 16px rgba(135,42,30,.4)}
+
+/* ---------- sections ---------- */
+section{padding:84px 0;scroll-margin-top:78px}
+section:nth-of-type(even){background:rgba(237,227,205,.45)}
+.sec-head{display:flex;flex-direction:column;align-items:center;text-align:center;margin-bottom:46px}
+.sec-no{font-size:13px;letter-spacing:6px;color:var(--cinnabar);margin-bottom:8px}
+.sec-head h2{font-size:clamp(34px,5vw,48px);letter-spacing:8px;color:var(--ink)}
+.sec-sub{color:var(--ink-soft);letter-spacing:3px;margin-top:10px;font-size:14px}
+.brush-line{width:180px;height:10px;margin-top:14px;background:radial-gradient(ellipse at center,var(--cinnabar) 0%,rgba(166,58,43,0) 72%);opacity:.65}
+
+/* cards */
+.card{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:24px;position:relative;transition:transform .3s,box-shadow .3s}
+.card:hover{transform:translateY(-4px);box-shadow:0 12px 30px rgba(60,45,20,.18)}
+.card h3{font-size:24px;letter-spacing:2px;margin-bottom:10px;color:var(--ink)}
+.card .tag{display:inline-block;font-size:11.5px;letter-spacing:2px;color:#fff;background:var(--jade);border-radius:4px;padding:2px 9px;margin-bottom:10px}
+.card .tag.red{background:var(--cinnabar)}
+.card .tag.blue{background:var(--indigo)}
+.card .tag.gold{background:var(--gold)}
+.card p{font-size:14.5px;color:var(--ink-soft)}
+.card ul{list-style:none;margin-top:8px}
+.card ul li{font-size:14px;color:var(--ink-soft);padding-left:18px;position:relative;margin-bottom:6px}
+.card ul li::before{content:"◆";position:absolute;left:0;top:0;font-size:9px;color:var(--cinnabar)}
+.chip{display:inline-block;background:var(--paper-3);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:13px;margin:3px 4px 3px 0;color:var(--ink)}
+.grid-2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.grid-4{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+
+/* overview special */
+.ov-intro{display:grid;grid-template-columns:1.2fr .8fr;gap:26px;align-items:stretch;margin-bottom:26px}
+.ov-intro .img-card{padding:10px;background:var(--paper-2);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.ov-intro .img-card img{border-radius:8px;width:100%;height:100%;object-fit:cover;display:block}
+.num-badge{position:absolute;top:-14px;left:18px;width:34px;height:34px;border-radius:50%;background:var(--ink);color:var(--paper-2);font-family:'Ma Shan Zheng';font-size:18px;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 10px rgba(0,0,0,.25)}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:22px;margin:26px 0}
+.duo .card{border-top:4px solid var(--cinnabar)}
+.duo .card:last-child{border-top-color:var(--jade)}
+.duo .card h3{font-size:26px}
+.arrow-note{font-size:13px;color:var(--cinnabar);letter-spacing:1px;margin-top:6px}
+
+/* flip cards */
+.flip{perspective:1400px;cursor:pointer;height:250px}
+.flip-inner{position:relative;width:100%;height:100%;transition:transform .7s;transform-style:preserve-3d}
+.flip.flipped .flip-inner{transform:rotateY(180deg)}
+.flip-face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:12px;padding:22px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.flip-front{background:var(--paper-2);border:1px solid var(--line);box-shadow:var(--shadow)}
+.flip-front .name{font-family:'Ma Shan Zheng';font-size:34px;letter-spacing:4px}
+.flip-front .role{font-size:13px;color:var(--cinnabar);letter-spacing:3px;margin-top:8px}
+.flip-front .hint{position:absolute;bottom:12px;font-size:11px;color:#b3a88f;letter-spacing:2px}
+.flip-back{background:var(--ink);color:var(--paper-2);transform:rotateY(180deg);font-size:14px;justify-content:center}
+.flip-back b{color:#e8c87a}
+.flip-back .bk-t{font-family:'Ma Shan Zheng';font-size:22px;margin-bottom:8px;color:#e8c87a}
+
+/* quotes */
+.quote-toggle{margin-top:12px;background:none;border:1px dashed var(--cinnabar);color:var(--cinnabar);border-radius:999px;padding:5px 14px;font-size:12.5px;letter-spacing:2px;transition:.25s}
+.quote-toggle:hover{background:rgba(166,58,43,.08)}
+.quote-box{max-height:0;overflow:hidden;transition:max-height .6s ease}
+.card.open .quote-box{max-height:420px}
+.quote-inner{margin-top:14px;border-left:3px solid var(--gold);background:var(--paper-3);border-radius:0 8px 8px 0;padding:12px 14px;font-size:13.5px;color:var(--ink-soft)}
+.quote-inner .src{display:block;margin-top:6px;color:var(--cinnabar);font-size:12px;letter-spacing:1px}
+
+/* lineage flow */
+.lineage{display:flex;align-items:stretch;gap:0;flex-wrap:wrap;justify-content:center;margin:36px 0 10px}
+.lin-node{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:16px 20px;min-width:150px;text-align:center;box-shadow:var(--shadow);position:relative}
+.lin-node .who{font-family:'Ma Shan Zheng';font-size:26px;letter-spacing:2px}
+.lin-node .what{font-size:12.5px;color:var(--cinnabar);letter-spacing:2px;margin-top:4px}
+.lin-node .note{font-size:12px;color:var(--ink-soft);margin-top:6px}
+.lin-arrow{align-self:center;font-size:26px;color:var(--cinnabar);padding:0 10px;user-select:none}
+
+/* era timeline */
+.era-tabs{display:flex;justify-content:center;gap:14px;margin:10px 0 30px;flex-wrap:wrap}
+.era-btn{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:14px 26px;text-align:center;transition:.25s;box-shadow:var(--shadow)}
+.era-btn .era-num{display:block;font-family:'Ma Shan Zheng';font-size:26px;color:var(--ink)}
+.era-btn small{display:block;font-size:12px;color:var(--ink-soft);letter-spacing:2px;margin-top:2px}
+.era-btn.active{background:var(--cinnabar);border-color:var(--cinnabar)}
+.era-btn.active .era-num,.era-btn.active small{color:#fff}
+.era-btn:hover{transform:translateY(-3px)}
+.era-panel{display:none;animation:fadeUp .5s ease}
+.era-panel.active{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.era-card{background:var(--paper-2);border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:var(--shadow)}
+.era-card h4{font-size:15px;letter-spacing:4px;color:#fff;background:var(--indigo);display:inline-block;border-radius:6px;padding:4px 12px;margin-bottom:12px}
+.era-card:nth-child(2) h4{background:var(--gold)}
+.era-card:nth-child(3) h4{background:var(--cinnabar)}
+.era-card p,.era-card li{font-size:13.8px;color:var(--ink-soft)}
+.era-card ul{list-style:none}
+.era-card li{padding-left:16px;position:relative;margin-bottom:6px}
+.era-card li::before{content:"●";position:absolute;left:0;font-size:8px;top:6px;color:var(--cinnabar)}
+
+/* tabs (poetry/ci, match sets) */
+.tab-row{display:flex;justify-content:center;gap:12px;margin-bottom:30px;flex-wrap:wrap}
+.tab-btn{padding:10px 30px;border-radius:999px;border:1px solid var(--line);background:var(--paper-2);font-size:15px;letter-spacing:4px;color:var(--ink-soft);transition:.25s;box-shadow:var(--shadow)}
+.tab-btn.active{background:var(--ink);color:var(--paper-2);border-color:var(--ink)}
+.pc-panel{display:none;animation:fadeUp .5s ease}
+.pc-panel.active{display:block}
+.img-side{display:grid;grid-template-columns:.9fr 2fr;gap:24px;align-items:start}
+.img-side .img-card{padding:10px;background:var(--paper-2);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow)}
+.img-side .img-card img{border-radius:8px;display:block;width:100%}
+.img-side .img-card figcaption{font-size:12px;color:var(--ink-soft);text-align:center;padding-top:8px;letter-spacing:2px}
+
+/* flow steps */
+.flow{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;margin:26px 0}
+.flow-step{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:10px 18px;font-size:13.5px;letter-spacing:1px;box-shadow:var(--shadow);text-align:center}
+.flow-step b{color:var(--cinnabar)}
+.flow-arr{color:var(--cinnabar);font-size:20px}
+
+/* figures */
+.fig-tools{display:flex;flex-direction:column;gap:14px;margin-bottom:26px}
+.fig-search{display:flex;align-items:center;gap:10px;background:var(--paper-2);border:1px solid var(--line);border-radius:999px;padding:10px 20px;box-shadow:var(--shadow)}
+.fig-search input{flex:1;border:none;background:none;font-family:'Noto Serif TC';font-size:15px;color:var(--ink);outline:none;letter-spacing:1px}
+.fig-search .icon{color:var(--cinnabar)}
+.fig-cats{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
+.fig-cat{border:1px solid var(--line);background:var(--paper-2);border-radius:999px;padding:6px 16px;font-size:13px;letter-spacing:2px;color:var(--ink-soft);transition:.2s}
+.fig-cat.active{background:var(--cinnabar);color:#fff;border-color:var(--cinnabar)}
+#figGrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
+.fig-chip{background:var(--paper-2);border:1px solid var(--line);border-radius:10px;padding:12px 16px;transition:.25s;box-shadow:0 3px 10px rgba(60,45,20,.08)}
+.fig-chip:hover{transform:translateY(-3px);border-color:var(--cinnabar)}
+.fig-chip .fn{font-weight:900;font-size:16px;letter-spacing:1px}
+.fig-chip .fc{font-size:11px;color:#fff;border-radius:4px;padding:1px 8px;margin-left:8px;vertical-align:2px}
+.fig-chip .fd{display:block;font-size:12.5px;color:var(--ink-soft);margin-top:4px}
+.g-thought{background:var(--cinnabar)}
+.g-prose{background:var(--indigo)}
+.g-poetry{background:var(--gold)}
+.g-ci{background:var(--jade)}
+.g-drama{background:#7a4a8c}
+.g-novel{background:#4a6b8a}
+.fig-empty{grid-column:1/-1;text-align:center;color:var(--ink-soft);padding:40px 0;letter-spacing:2px}
+
+/* quiz */
+.quiz-box{max-width:760px;margin:0 auto;background:var(--paper-2);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);padding:34px;position:relative;overflow:hidden}
+.quiz-box::before{content:"試";position:absolute;right:-20px;top:-30px;font-family:'Ma Shan Zheng';font-size:160px;color:rgba(166,58,43,.07);pointer-events:none}
+.quiz-head{display:flex;justify-content:space-between;align-items:center;font-size:13.5px;letter-spacing:2px;color:var(--ink-soft);margin-bottom:14px}
+.quiz-head b{color:var(--cinnabar)}
+.quiz-prog{height:6px;background:var(--paper-3);border-radius:99px;overflow:hidden;margin-bottom:24px}
+.quiz-prog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cinnabar),var(--gold));transition:width .4s}
+.quiz-q{font-size:19px;font-weight:700;letter-spacing:1px;margin-bottom:20px;line-height:1.7}
+.quiz-opts{display:flex;flex-direction:column;gap:12px}
+.quiz-opt{text-align:left;background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:13px 18px;font-size:15px;letter-spacing:.5px;transition:.2s;color:var(--ink)}
+.quiz-opt:hover:not(:disabled){border-color:var(--cinnabar);background:rgba(166,58,43,.06);transform:translateX(4px)}
+.quiz-opt .abc{display:inline-block;width:26px;height:26px;border-radius:50%;background:var(--paper-3);text-align:center;line-height:26px;font-size:13px;margin-right:10px;color:var(--ink-soft)}
+.quiz-opt.correct{background:rgba(62,107,88,.14);border-color:var(--jade);color:var(--jade);font-weight:700}
+.quiz-opt.correct .abc{background:var(--jade);color:#fff}
+.quiz-opt.wrong{background:rgba(166,58,43,.12);border-color:var(--cinnabar);color:var(--cinnabar)}
+.quiz-opt.wrong .abc{background:var(--cinnabar);color:#fff}
+.quiz-exp{margin-top:18px;background:var(--paper-3);border-left:3px solid var(--gold);border-radius:0 8px 8px 0;padding:12px 16px;font-size:13.8px;color:var(--ink-soft);animation:fadeUp .4s}
+.quiz-foot{display:flex;justify-content:flex-end;margin-top:20px}
+.quiz-start-t{font-family:'Ma Shan Zheng';font-size:40px;letter-spacing:6px;text-align:center;margin-bottom:8px}
+.quiz-start-p{text-align:center;color:var(--ink-soft);font-size:14.5px;margin-bottom:24px}
+.quiz-center{text-align:center}
+.final-score{font-family:'Ma Shan Zheng';font-size:64px;color:var(--cinnabar);line-height:1.2}
+.final-grade{display:inline-block;background:var(--cinnabar);color:#fff;font-family:'Ma Shan Zheng';font-size:30px;letter-spacing:6px;padding:8px 26px;border-radius:8px;transform:rotate(-3deg);margin:16px 0 10px;box-shadow:inset 0 0 0 3px rgba(255,255,255,.4),0 6px 16px rgba(135,42,30,.35)}
+
+/* match game */
+.match-arena{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:8px}
+.match-col{display:flex;flex-direction:column;gap:10px}
+.match-col h5{text-align:center;font-size:14px;letter-spacing:4px;color:var(--ink-soft);margin-bottom:4px}
+.m-item{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:11px 14px;font-size:14.5px;text-align:center;letter-spacing:1px;transition:.2s;user-select:none}
+.m-item:hover{border-color:var(--indigo)}
+.m-item.sel{background:var(--indigo);color:#fff;border-color:var(--indigo);transform:scale(1.03)}
+.m-item.matched{background:rgba(62,107,88,.15);border-color:var(--jade);color:var(--jade);pointer-events:none;opacity:.75}
+.m-item.shake{animation:shake .45s}
+@keyframes shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}
+#matchStatus{text-align:center;margin-top:18px;font-size:14px;letter-spacing:2px;color:var(--ink-soft)}
+#matchStatus.win{color:var(--jade);font-weight:700;font-size:16px}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+.reveal.visible{opacity:1;transform:none}
+
+/* footer */
+footer{background:var(--ink);color:#cfc8b8;padding:50px 0 40px;text-align:center}
+footer .f-title{font-family:'Ma Shan Zheng';font-size:30px;letter-spacing:6px;color:var(--paper-2)}
+footer p{font-size:13px;margin-top:10px;letter-spacing:1px}
+footer .f-seal{width:44px;height:44px;background:var(--cinnabar);color:#fff;font-family:'Ma Shan Zheng';font-size:20px;display:inline-flex;align-items:center;justify-content:center;border-radius:6px;transform:rotate(-4deg);margin-bottom:14px;box-shadow:inset 0 0 0 2px rgba(255,255,255,.4)}
+
+#backtop{position:fixed;right:22px;bottom:26px;width:48px;height:48px;border-radius:50%;background:var(--ink);color:var(--paper-2);border:none;font-size:18px;opacity:0;pointer-events:none;transition:.3s;z-index:40;box-shadow:0 6px 16px rgba(0,0,0,.3)}
+#backtop.show{opacity:1;pointer-events:auto}
+#backtop:hover{background:var(--cinnabar)}
+
+@media(max-width:900px){
+  .ov-intro,.img-side{grid-template-columns:1fr}
+  .era-panel.active{grid-template-columns:1fr}
+  .duo{grid-template-columns:1fr}
+  .hero-vertical{display:none}
+  .match-arena{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+
+<nav id="nav">
+  <div class="nav-inner">
+    <a class="brand" href="#home">
+      <span class="brand-seal">清</span>
+      <span class="brand-txt">清代文學書房<small>互動學習・綱要與概論</small></span>
+    </a>
+    <div class="nav-links">
+      <a class="nav-link" href="#overview">時代總覽</a>
+      <a class="nav-link" href="#prose">散文流變</a>
+      <a class="nav-link" href="#poetry">詩詞集萃</a>
+      <a class="nav-link" href="#novel">戲曲小說</a>
+      <a class="nav-link" href="#figures">人物速查</a>
+      <a class="nav-link" href="#quiz">知識測驗</a>
+    </div>
+  </div>
+</nav>
+
+<header id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-veil"></div>
+  <div class="hero-inner">
+    <span class="hero-kicker">◆ 清代文學綱要 × 清代散文概論 ◆</span>
+    <h1 class="hero-title">清代文學<em>學習書房</em></h1>
+    <p class="hero-sub">樸學興起・流派紛呈——舊文學的結束，新文學的萌芽</p>
+    <p class="hero-desc">本頁依據《清代文學綱要》（2023/2/29）與《清代散文概論》（2024/3/14）兩份講義整理，涵蓋清代散文流派、詩歌、詞、戲曲與小說之發展脈絡，並附互動測驗與配對遊戲，助你輕鬆掌握清代文學全貌。</p>
+    <div class="hero-stats">
+      <span class="stat-chip"><b>7</b>散文流派</span>
+      <span class="stat-chip"><b>6</b>詩歌群體</span>
+      <span class="stat-chip"><b>4</b>詞派・名家</span>
+      <span class="stat-chip"><b>4</b>譴責小說</span>
+      <span class="stat-chip"><b>70+</b>文學人物</span>
+    </div>
+    <div class="hero-cta">
+      <a class="btn primary" href="#overview">開始學習 ▸</a>
+      <a class="btn ghost" href="#quiz">挑戰科舉測驗</a>
+    </div>
+  </div>
+  <div class="hero-vertical">清代文學綱要・清代散文概論</div>
+  <div class="hero-seal">學</div>
+</header>
+
+<main>
+<!-- ================= 壹、時代總覽 ================= -->
+<section id="overview">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">壹</span>
+      <h2>時代總覽</h2>
+      <p class="sec-sub">樸學的興起・晚明的影響・清初思想家</p>
+      <div class="brush-line"></div>
+    </div>
+
+    <div class="ov-intro reveal">
+      <div class="card" style="border-top:4px solid var(--cinnabar)">
+        <h3>清代文學的特點與特質</h3>
+        <p>清代文學以「樸學的興起」為主流。其特質在於：<b>舊文學的結束</b>與<b>新文學的萌芽</b>——文學逐漸變得現代化、西方化。</p>
+        <ul>
+          <li>主流：樸學興起，義理、考據、文章並重</li>
+          <li>舊體文學發展已到盡頭，難以超越</li>
+          <li>新文學萌芽，開啟現代化、西方化之門</li>
+        </ul>
+      </div>
+      <figure class="img-card">
+        <img src="https://image.qwenlm.ai/public_source/1c6f5f80-d44b-40f6-91e3-30765ba18bd2/102b94351-e2b5-40ac-83d9-e286d1becbb0.png" alt="清代文人書齋寫作圖">
+        <figcaption>文人伏案・義理考據文章並重</figcaption>
+      </figure>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin:34px 0 18px;text-align:center">樸學興起的三大原因</h3>
+    <div class="grid-3 reveal">
+      <div class="card"><span class="num-badge">一</span>
+        <h3 style="font-size:20px">高壓懷柔的政治環境</h3>
+        <p>文字獄頻仍，士人避談時政，轉而埋首考據之學。</p>
+      </div>
+      <div class="card"><span class="num-badge">二</span>
+        <h3 style="font-size:20px">反對晚明王學的空洞</h3>
+        <p>反思「格物致知、心即理」等心學流弊，轉向務實學風。</p>
+      </div>
+      <div class="card"><span class="num-badge">三</span>
+        <h3 style="font-size:20px">舊體文學已到盡頭</h3>
+        <p>舊體文學發展已臻極致，很難再有所超越。</p>
+      </div>
+    </div>
+
+    <div class="duo reveal">
+      <div class="card">
+        <span class="tag red">特質・上</span>
+        <h3>舊文學的結束</h3>
+        <p>舊體詩文、戲曲發展至此已達終點，如蔣士銓雜劇標誌「舊戲曲發展至此結束」。</p>
+      </div>
+      <div class="card">
+        <span class="tag">特質・下</span>
+        <h3>新文學的萌芽</h3>
+        <p>文學逐漸變得現代化、西方化，至晚清報刊興起、維新派新文體，開啟現代文學之先聲。</p>
+        <p class="arrow-note">→ 由「結束」走向「萌芽」，是清代文學最關鍵的轉折。</p>
+      </div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin:34px 0 6px;text-align:center">晚明文學的影響</h3>
+    <p class="reveal" style="text-align:center;color:var(--ink-soft);font-size:14px;margin-bottom:20px">繼承公安派的思潮，點擊卡片翻面查看代表人物 ▾</p>
+    <div class="grid-3 reveal">
+      <div class="flip" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><span class="name">金聖歎</span><span class="role">戲曲・小說批評</span><span class="hint">點擊翻面 ↻</span></div>
+          <div class="flip-face flip-back"><div class="bk-t">金聖歎</div>繼承公安派思潮，<br>以<b>戲曲、小說批評</b>著稱，<br>開文學批評新風。</div>
+        </div>
+      </div>
+      <div class="flip" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><span class="name">李漁</span><span class="role">戲曲理論</span><span class="hint">點擊翻面 ↻</span></div>
+          <div class="flip-face flip-back"><div class="bk-t">李漁</div>戲曲理論見於<b>《閒情偶寄》</b>；<br>另有《十二樓》，<br>反格律、通俗淺顯。</div>
+        </div>
+      </div>
+      <div class="flip" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><span class="name">袁枚</span><span class="role">詩主性靈</span><span class="hint">點擊翻面 ↻</span></div>
+          <div class="flip-face flip-back"><div class="bk-t">袁枚</div><b>詩主性靈、反對擬古</b>，<br>為性靈詩派代表，<br>亦列乾嘉駢文八大家。</div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin:40px 0 6px;text-align:center">清初重要思想家</h3>
+    <p class="reveal" style="text-align:center;color:var(--ink-soft);font-size:14px;margin-bottom:20px">明經致用、文以載道 → 文學要有實際的用處；反對明代文學流派、反對小說戲曲</p>
+    <div class="grid-3 reveal">
+      <div class="flip" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><span class="name">顧炎武</span><span class="role">清初三大儒</span><span class="hint">點擊翻面 ↻</span></div>
+          <div class="flip-face flip-back"><div class="bk-t">顧炎武</div>兼具思想家與學者身分，<br>提倡<b>「經世致用」</b>，<br>影響清代學風與文風。</div>
+        </div>
+      </div>
+      <div class="flip" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><span class="name">黃宗羲</span><span class="role">清初三大儒</span><span class="hint">點擊翻面 ↻</span></div>
+          <div class="flip-face flip-back"><div class="bk-t">黃宗羲</div>主張文學要有<b>實際用處</b>，<br>明經致用、文以載道，<br>反對明代文學流派。</div>
+        </div>
+      </div>
+      <div class="flip" onclick="this.classList.toggle('flipped')">
+        <div class="flip-inner">
+          <div class="flip-face flip-front"><span class="name">王夫之</span><span class="role">清初三大儒</span><span class="hint">點擊翻面 ↻</span></div>
+          <div class="flip-face flip-back"><div class="bk-t">王夫之</div>強調<b>「經世致用」</b>，<br>與顧、黃並稱清初三大儒，<br>奠定清初務實學風。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 貳、散文流變 ================= -->
+<section id="prose">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">貳</span>
+      <h2>散文流變</h2>
+      <p class="sec-sub">四大特點・桐城法脈・三時期流變</p>
+      <div class="brush-line"></div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin-bottom:20px;text-align:center">清代散文四大特點（點擊展開原文）</h3>
+    <div class="grid-2 reveal">
+      <div class="card">
+        <span class="tag red">特點一</span><h3>義理・考據・文章並重</h3>
+        <p>多數散文作者都有學術基礎，學者多能文、作家亦作學問，是清代散文最重要的特徵。</p>
+        <button class="quote-toggle">展開原文 ▾</button>
+        <div class="quote-box"><div class="quote-inner">
+          「國朝文以康、雍、乾嘉之際為極盛，其時樸學競出，文章多元本經術，雖敷異其趣，要歸于有則，無前明標損依附之習。」<span class="src">——湯壽潛《國朝文匯》序</span>
+          「余嘗論學問之事有三端焉：曰義理也、考證也、文章也。是三者，茍善用之，則皆足以相濟；茍不善用之，則或相害。」<span class="src">——姚鼐〈述庵文鈔序〉</span>
+        </div></div>
+      </div>
+      <div class="card">
+        <span class="tag red">特點二</span><h3>聯繫現實・重視實用</h3>
+        <p>清初顧炎武、黃宗羲等提倡「經世致用」，影響深遠；多數作家與社會緊密連結，作品關心時政、反映社會現實。</p>
+        <button class="quote-toggle">展開原文 ▾</button>
+        <div class="quote-box"><div class="quote-inner">
+          「人無經濟，則雖累牘，不適於用。」<span class="src">——劉大櫆〈論文偶記〉</span>
+        </div></div>
+      </div>
+      <div class="card">
+        <span class="tag red">特點三</span><h3>組織派別・發展流派</h3>
+        <p>結派風氣承自明代。漢學家因學而及文，重考證而輕文章；文章家因文及學、因文見道而偏於文。影響最久者首推桐城派。</p>
+        <button class="quote-toggle">展開貢獻 ▾</button>
+        <div class="quote-box"><div class="quote-inner">
+          桐城派貢獻：一、團結大批作家，創作有物有序、文情並美之散文；二、系統總結古代散文創作經驗與理論，如方苞「義法說」、劉大櫆「神氣論」、姚鼐「風格論」。<span class="src">——《清代散文概論》</span>
+        </div></div>
+      </div>
+      <div class="card">
+        <span class="tag red">特點四</span><h3>講究技法・重視美文</h3>
+        <p>散文專論、專著極多，研究精細遠勝明代，對創作技巧要求極高，大量文學散文應運而生。</p>
+        <button class="quote-toggle">展開原文 ▾</button>
+        <div class="quote-box"><div class="quote-inner">
+          袁枚：「自抒所得」、「非翻空不能見長」；方苞：文章要「澄心無滓」、寫人須有「性姿風采」；姚鼐：「神、理、氣、味、格、律、聲、色」。<span class="src">——《清代散文概論》</span>
+        </div></div>
+      </div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin:50px 0 4px;text-align:center">桐城法脈</h3>
+    <p class="reveal" style="text-align:center;color:var(--ink-soft);font-size:14px">影響清代文壇最久的流派傳承</p>
+    <div class="lineage reveal">
+      <div class="lin-node"><div class="who">戴名世</div><div class="what">開山</div><div class="note">桐城先聲</div></div>
+      <div class="lin-arrow">➤</div>
+      <div class="lin-node"><div class="who">方苞</div><div class="what">義法說</div><div class="note">澄心無滓</div></div>
+      <div class="lin-arrow">➤</div>
+      <div class="lin-node"><div class="who">劉大櫆</div><div class="what">神氣論</div><div class="note">《論文偶記》</div></div>
+      <div class="lin-arrow">➤</div>
+      <div class="lin-node"><div class="who">姚鼐</div><div class="what">風格論</div><div class="note">《古文辭類纂》</div></div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin:44px 0 20px;text-align:center">七大流派・點擊翻面</h3>
+    <div class="grid-3 reveal">
+      <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner">
+        <div class="flip-face flip-front"><span class="name">清初三大家</span><span class="role">侯方域・魏禧・汪琬</span><span class="hint">點擊翻面 ↻</span></div>
+        <div class="flip-face flip-back"><div class="bk-t">清初散文三大家</div>文風模仿<b>唐宋八大家</b>，<br>繼承唐宋派。</div>
+      </div></div>
+      <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner">
+        <div class="flip-face flip-front"><span class="name">桐城派</span><span class="role">方苞・劉大櫆・姚鼐</span><span class="hint">點擊翻面 ↻</span></div>
+        <div class="flip-face flip-back"><div class="bk-t">桐城派</div>重視<b>義法</b>、求其根源；古文與詩詞歌賦分開，輕視小說戲曲。開山戴名世，著作《古文辭類纂》。</div>
+      </div></div>
+      <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner">
+        <div class="flip-face flip-front"><span class="name">陽湖派</span><span class="role">惲敬・張惠言</span><span class="hint">點擊翻面 ↻</span></div>
+        <div class="flip-face flip-back"><div class="bk-t">陽湖派</div>喜作<b>駢文</b>、兼取子史雜家，為桐城派旁支，但不如桐城嚴謹。</div>
+      </div></div>
+      <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner">
+        <div class="flip-face flip-front"><span class="name">湘鄉派</span><span class="role">曾國藩等</span><span class="hint">點擊翻面 ↻</span></div>
+        <div class="flip-face flip-back"><div class="bk-t">湘鄉派</div>繼承方、姚文風，範圍擴大、講究用處，促成<b>清末古文中興</b>。代表：曾國藩、張裕釗、吳汝綸、黎庶昌、薛福成。</div>
+      </div></div>
+      <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner">
+        <div class="flip-face flip-front"><span class="name">侯官派</span><span class="role">林則徐・嚴復・林紓</span><span class="hint">點擊翻面 ↻</span></div>
+        <div class="flip-face flip-back"><div class="bk-t">侯官派</div>不離桐城宗旨，作品多以<b>翻譯文學</b>為主；因思想保守，終被淘汰於時代潮流之外。</div>
+      </div></div>
+      <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner">
+        <div class="flip-face flip-front"><span class="name">維新派</span><span class="role">康有為・梁啟超</span><span class="hint">點擊翻面 ↻</span></div>
+        <div class="flip-face flip-back"><div class="bk-t">維新派</div>中西思想深入貫通；報刊大量出版，時事評述即時表達。梁啟超創<b>《新民叢報》體</b>。</div>
+      </div></div>
+      <div class="flip" onclick="this.classList.toggle('flipped')"><div class="flip-inner">
+        <div class="flip-face flip-front"><span class="name">清代駢文</span><span class="role">三時期代表</span><span class="hint">點擊翻面 ↻</span></div>
+        <div class="flip-face flip-back"><div class="bk-t">清代駢文</div>清初：陳維崧、吳綺、章藻功；乾嘉八大家：汪中、袁枚、孔廣森等；晚清：皮錫瑞、王闓運。</div>
+      </div></div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin:50px 0 24px;text-align:center">散文三時期流變</h3>
+    <div class="era-tabs reveal">
+      <button class="era-btn active" data-era="early"><span class="era-num">初期</span><small>清初至康熙</small></button>
+      <button class="era-btn" data-era="mid"><span class="era-num">中期</span><small>乾嘉盛世</small></button>
+      <button class="era-btn" data-era="late"><span class="era-num">末期</span><small>道咸同光</small></button>
+    </div>
+    <div class="era-panel active" id="era-early">
+      <div class="era-card"><h4>背 景</h4><p>向固有「道統」、「文統」回歸；文人兼具思想家與學者身分，反思明亡、學風趨實。</p></div>
+      <div class="era-card"><h4>特 點</h4><ul><li>兼具思想家與學者身分</li><li>以詩文創作為主的群體</li><li>提倡「經世致用」、文以載道</li></ul></div>
+      <div class="era-card"><h4>流派作者</h4><ul><li>清初三大儒：顧炎武、黃宗羲、王夫之</li><li>清初散文三大家：侯方域、魏禧、汪琬</li></ul></div>
+    </div>
+    <div class="era-panel" id="era-mid">
+      <div class="era-card"><h4>背 景</h4><ul><li>整理、辨析、考證等學術活動日益濃厚</li><li>接續明代「前後七子」與「唐宋派」討論，深入檢討散文寫作規範</li></ul></div>
+      <div class="era-card"><h4>特 點</h4><ul><li>桐城派大張旗幟，確立宗主地位</li><li>未屬流派作家多元發展</li><li>嘉慶間出現陽湖派（桐城分支）</li></ul></div>
+      <div class="era-card"><h4>流派作者</h4><ul><li>桐城派：開山戴名世；代表方苞、劉大櫆、姚鼐</li><li>非流派：鄭燮（板橋）、袁枚</li><li>陽湖派：惲敬、張惠言</li></ul></div>
+    </div>
+    <div class="era-panel" id="era-late">
+      <div class="era-card"><h4>背 景</h4><ul><li>古代散文終結期，向現代文學轉化</li><li>對改革的呼喚與期待</li><li>科技發展、報章刊物大量出版</li></ul></div>
+      <div class="era-card"><h4>特 點</h4><ul><li>堅持古文家「明道」、「載道」傳統</li><li>文體與文風實現改革與創新</li><li>中西思想深入貫通融合</li></ul></div>
+      <div class="era-card"><h4>流派作者</h4><ul><li>湘鄉派：曾國藩、張裕釗、吳汝綸、黎庶昌、薛福成（義理、詞章、經濟、考據四兼顧）</li><li>侯官派：林則徐、嚴復、林紓</li><li>維新派：康有為、梁啟超</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 叁、詩詞集萃 ================= -->
+<section id="poetry">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">叁</span>
+      <h2>詩詞集萃</h2>
+      <p class="sec-sub">尊唐・宗宋・性靈・陽羨・浙西・常州</p>
+      <div class="brush-line"></div>
+    </div>
+    <div class="tab-row reveal">
+      <button class="tab-btn pc-tab active" data-pc="poetry">詩 歌</button>
+      <button class="tab-btn pc-tab" data-pc="ci">詞</button>
+    </div>
+
+    <div class="pc-panel active" id="pc-poetry">
+      <div class="img-side">
+        <figure class="img-card reveal">
+          <img src="https://image.qwenlm.ai/public_source/1c6f5f80-d44b-40f6-91e3-30765ba18bd2/1fe426ce0-ecb5-45b6-b235-f12ff10268e4.png" alt="詩人望月圖">
+          <figcaption>詩人臨崖望月・清代詩壇</figcaption>
+        </figure>
+        <div class="grid-2 reveal">
+          <div class="card"><span class="tag red">清初</span><h3>清初詩壇</h3><p><span class="chip">錢謙益</span><span class="chip">吳偉業</span></p></div>
+          <div class="card"><span class="tag blue">尊唐</span><h3>尊唐詩派</h3><p><span class="chip">王士禎（漁洋山人）</span><span class="chip">施閏章</span><span class="chip">宋琬</span><span class="chip">朱彝尊</span><span class="chip">趙執信</span><span class="chip">翁方綱</span></p></div>
+          <div class="card"><span class="tag gold">宗宋</span><h3>宗宋詩派</h3><p><span class="chip">宋犖</span><span class="chip">查慎行</span><span class="chip">厲鶚</span><span class="chip">趙翼</span></p></div>
+          <div class="card"><span class="tag">性靈</span><h3>性靈詩派</h3><p><span class="chip">袁枚</span><span class="chip">鄭板橋</span><span class="chip">黃景仁</span><span class="chip">張問陶</span></p></div>
+          <div class="card"><span class="tag blue">乾嘉道光</span><h3>乾嘉・道光</h3><p><span class="chip">蔣士銓</span><span class="chip">舒位</span><span class="chip">王曇</span><span class="chip">龔自珍</span></p></div>
+          <div class="card"><span class="tag red">晚清</span><h3>晚清詩人</h3><p><span class="chip">黃遵憲</span><span class="chip">王闓運</span></p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pc-panel" id="pc-ci">
+      <div class="grid-2 reveal" style="display:grid">
+        <div class="card" style="border-top:4px solid var(--cinnabar)">
+          <h3>納蘭容若（性德）</h3>
+          <p>清詞名家，獨樹一幟，以真摯深情之詞風名世。</p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--indigo)">
+          <span class="tag blue">詞派</span><h3>陽羨派</h3>
+          <p><span class="chip">陳維崧</span><span class="chip">曹貞吉</span><span class="chip">孫枝蔚</span></p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--jade)">
+          <span class="tag">詞派</span><h3>浙西派</h3>
+          <p><span class="chip">朱彝尊</span><span class="chip">厲鶚</span><span class="chip">項源祚</span>等，另有「浙西六大家」。</p>
+        </div>
+        <div class="card" style="border-top:4px solid var(--gold)">
+          <span class="tag gold">詞派</span><h3>常州詞派</h3>
+          <p><span class="chip">張惠言</span><span class="chip">周濟</span><span class="chip">金應珹</span><span class="chip">金式玉</span><span class="chip">鄭掄元</span></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 肆、戲曲小說 ================= -->
+<section id="novel">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">肆</span>
+      <h2>戲曲小說</h2>
+      <p class="sec-sub">南洪北孔・崑曲沒落・四大譴責</p>
+      <div class="brush-line"></div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin-bottom:20px;text-align:center">戲 曲</h3>
+    <div class="img-side reveal" style="margin-bottom:30px">
+      <figure class="img-card">
+        <img src="https://image.qwenlm.ai/public_source/1c6f5f80-d44b-40f6-91e3-30765ba18bd2/190cccf06-02f3-4746-9d78-8fbd55d4020f.png" alt="崑曲演員圖">
+        <figcaption>水袖翩然・崑曲身段</figcaption>
+      </figure>
+      <div>
+        <div class="grid-2">
+          <div class="card" style="border-top:4px solid var(--cinnabar)">
+            <span class="tag red">傳奇・南洪</span><h3>洪昇《長生殿》</h3><p>與孔尚任並稱「南洪北孔」，為清代傳奇雙璧之一。</p>
+          </div>
+          <div class="card" style="border-top:4px solid var(--indigo)">
+            <span class="tag blue">傳奇・北孔</span><h3>孔尚任《桃花扇》</h3><p>借離合之情，寫興亡之感，與《長生殿》齊名。</p>
+          </div>
+          <div class="card">
+            <span class="tag gold">雜劇</span><h3>蔣士銓</h3><p>《四絃秋》、《臨川夢》——舊戲曲發展至此結束。</p>
+          </div>
+          <div class="card">
+            <span class="tag">戲曲理論</span><h3>李漁《十二樓》</h3><p>反格律、通俗淺顯；理論見於《閒情偶寄》。</p>
+          </div>
+        </div>
+        <div class="flow">
+          <div class="flow-step"><b>崑曲沒落</b></div><span class="flow-arr">➤</span>
+          <div class="flow-step"><b>花部興起</b></div><span class="flow-arr">➤</span>
+          <div class="flow-step">皮黃（始於湖北，與徽調相混）</div><span class="flow-arr">➤</span>
+          <div class="flow-step">乾隆55年（1790）<b>徽班進京</b></div><span class="flow-arr">➤</span>
+          <div class="flow-step">形成<b>京劇</b>基礎<br><small style="font-size:11px;color:var(--ink-soft)">亂彈戲亦由花部演變而來</small></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin-bottom:20px;text-align:center">小 說・點擊翻面</h3>
+    <div class="img-side reveal">
+      <figure class="img-card">
+        <img src="https://image.qwenlm.ai/public_source/1c6f5f80-d44b-40f6-91e3-30765ba18bd2/1fc4e2666-d8cf-4d09-9691-2fbc5c74c0de.png" alt="紅樓夢園林圖">
+        <figcaption>園林仕女・紅樓意境</figcaption>
+      </figure>
+      <div>
+        <div class="grid-2" style="margin-bottom:20px">
+          <div class="flip" onclick="this.classList.toggle('flipped')" style="height:190px"><div class="flip-inner">
+            <div class="flip-face flip-front"><span class="name">《聊齋誌異》</span><span class="role">蒲松齡</span><span class="hint">點擊翻面 ↻</span></div>
+            <div class="flip-face flip-back"><div class="bk-t">聊齋誌異</div>文言短篇小說集，<br>寫鬼寫妖、刺貪刺虐。</div>
+          </div></div>
+          <div class="flip" onclick="this.classList.toggle('flipped')" style="height:190px"><div class="flip-inner">
+            <div class="flip-face flip-front"><span class="name">《儒林外史》</span><span class="role">吳敬梓</span><span class="hint">點擊翻面 ↻</span></div>
+            <div class="flip-face flip-back"><div class="bk-t">儒林外史</div>諷刺科場與士林，<br>開諷刺小說先河。</div>
+          </div></div>
+          <div class="flip" onclick="this.classList.toggle('flipped')" style="height:190px"><div class="flip-inner">
+            <div class="flip-face flip-front"><span class="name">《紅樓夢》</span><span class="role">曹雪芹</span><span class="hint">點擊翻面 ↻</span></div>
+            <div class="flip-face flip-back"><div class="bk-t">紅樓夢</div>古典小說巔峰，<br>寫盡家族興亡與人情悲歡。</div>
+          </div></div>
+          <div class="flip" onclick="this.classList.toggle('flipped')" style="height:190px"><div class="flip-inner">
+            <div class="flip-face flip-front"><span class="name">《鏡花緣》</span><span class="role">李汝珍</span><span class="hint">點擊翻面 ↻</span></div>
+            <div class="flip-face flip-back"><div class="bk-t">鏡花緣</div>才學小說，<br>海外遊歷奇想繽紛。</div>
+          </div></div>
+        </div>
+        <div class="grid-2">
+          <div class="card"><span class="tag blue">類型</span><h3>俠義小說</h3><p><span class="chip">《兒女英雄傳》</span><span class="chip">《三俠五義》</span><span class="chip">《萬年青》</span><span class="chip">《施公案》</span></p></div>
+          <div class="card"><span class="tag gold">類型</span><h3>狎邪小說</h3><p><span class="chip">《品花寶鑑》</span><span class="chip">《海上花列傳》</span><span class="chip">《九尾龜》</span></p></div>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="callig reveal" style="font-size:28px;letter-spacing:4px;margin:44px 0 20px;text-align:center">晚清四大譴責小說</h3>
+    <div class="grid-4 reveal">
+      <div class="card" style="text-align:center"><span class="tag red">李寶嘉</span><h3 style="font-size:20px">《官場現形記》</h3><p>另著《文明小史》</p></div>
+      <div class="card" style="text-align:center"><span class="tag gold">吳沃堯</span><h3 style="font-size:20px">《二十年目睹之怪現狀》</h3><p>揭晚清社會怪現狀</p></div>
+      <div class="card" style="text-align:center"><span class="tag blue">劉鶚</span><h3 style="font-size:20px">《老殘遊記》</h3><p>遊歷見聞、針砭時弊</p></div>
+      <div class="card" style="text-align:center"><span class="tag">曾樸</span><h3 style="font-size:20px">《孽海花》</h3><p>寫政壇與名士離合</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 伍、人物速查 ================= -->
+<section id="figures">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">伍</span>
+      <h2>人物速查</h2>
+      <p class="sec-sub">輸入姓名或關鍵字，快速檢索講義人物</p>
+      <div class="brush-line"></div>
+    </div>
+    <div class="fig-tools reveal">
+      <div class="fig-search">
+        <span class="icon">◈</span>
+        <input id="figInput" type="text" placeholder="搜尋人物，例如：姚鼐、責、性靈……">
+      </div>
+      <div class="fig-cats">
+        <button class="fig-cat active" data-g="all">全部</button>
+        <button class="fig-cat" data-g="thought">思想批評</button>
+        <button class="fig-cat" data-g="prose">散文流派</button>
+        <button class="fig-cat" data-g="poetry">詩歌</button>
+        <button class="fig-cat" data-g="ci">詞</button>
+        <button class="fig-cat" data-g="drama">戲曲</button>
+        <button class="fig-cat" data-g="novel">小說</button>
+      </div>
+    </div>
+    <div id="figGrid" class="reveal"></div>
+  </div>
+</section>
+
+<!-- ================= 陸、知識測驗 ================= -->
+<section id="quiz">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="sec-no">陸</span>
+      <h2>知識測驗</h2>
+      <p class="sec-sub">選擇題科舉試場・作者作品配對遊戲</p>
+      <div class="brush-line"></div>
+    </div>
+
+    <div class="quiz-box reveal">
+      <div id="quizStart">
+        <div class="quiz-start-t">科舉試場</div>
+        <p class="quiz-start-p">共 14 題選擇題，題目隨機出序。答完依成績授予科舉功名：<br>狀元・進士・舉人・秀才・童生。敢問閣下學識如何？</p>
+        <div class="quiz-center"><button class="btn primary" id="quizStartBtn">進入考場 ▸</button></div>
+      </div>
+      <div id="quizRun" class="hidden">
+        <div class="quiz-head"><span>第 <b id="quizCount">1 / 14</b> 題</span><span>得分：<b id="quizScore">0</b></span></div>
+        <div class="quiz-prog"><i id="quizProg"></i></div>
+        <div class="quiz-q" id="quizQ"></div>
+        <div class="quiz-opts" id="quizOpts"></div>
+        <div class="quiz-exp hidden" id="quizExp"></div>
+        <div class="quiz-foot"><button class="btn primary hidden" id="quizNext">下一題 ▸</button></div>
+      </div>
+      <div id="quizEnd" class="hidden quiz-center">
+        <p style="letter-spacing:3px;color:var(--ink-soft)">本次成績</p>
+        <div class="final-score" id="quizFinal">0 / 14</div>
+        <div><span class="final-grade" id="quizGrade">狀元</span></div>
+        <p id="quizMsg" style="color:var(--ink-soft);margin-bottom:22px"></p>
+        <button class="btn ghost" id="quizRestart">再考一次 ↻</button>
+      </div>
+    </div>
+
+    <div class="quiz-box reveal" style="margin-top:30px">
+      <div class="quiz-start-t" style="font-size:32px">配對遊戲</div>
+      <p class="quiz-start-p">先點左欄、再點右欄，配對成功即鎖定。試試你能幾次完成！</p>
+      <div class="tab-row" style="margin-bottom:18px">
+        <button class="tab-btn mset-btn active" data-set="works" style="padding:8px 22px;font-size:14px">作者 × 作品</button>
+        <button class="tab-btn mset-btn" data-set="schools" style="padding:8px 22px;font-size:14px">流派 × 特色</button>
+      </div>
+      <div class="match-arena">
+        <div class="match-col"><h5>— 左 欄 —</h5><div id="matchLeft" style="display:flex;flex-direction:column;gap:10px"></div></div>
+        <div class="match-col"><h5>— 右 欄 —</h5><div id="matchRight" style="display:flex;flex-direction:column;gap:10px"></div></div>
+      </div>
+      <div id="matchStatus"></div>
+      <div class="quiz-center" style="margin-top:14px"><button class="btn ghost" id="matchReset" style="padding:8px 22px;font-size:13px">重新洗牌 ↻</button></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="f-seal">清</div>
+    <div class="f-title">清代文學互動學習書房</div>
+    <p>資料來源：《清代文學綱要》（2023/2/29）・《清代散文概論》（2024/3/14）</p>
+    <p>參考用書：盧國屏《中國文學史綱要》</p>
+  </div>
+</footer>
+
+<button id="backtop" title="回到頂部">▲</button>
+
+<script>
+/* ============ 工具 ============ */
+function shuffle(arr){var a=arr.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+
+/* ============ 進度條 / 導航 / 回頂部 ============ */
+var progressBar=document.getElementById('progress'),nav=document.getElementById('nav'),backtop=document.getElementById('backtop');
+window.addEventListener('scroll',function(){
+  var h=document.documentElement;
+  var p=h.scrollTop/(h.scrollHeight-h.clientHeight)*100;
+  progressBar.style.width=p+'%';
+  nav.classList.toggle('scrolled',h.scrollTop>10);
+  backtop.classList.toggle('show',h.scrollTop>600);
+});
+backtop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+/* scrollspy */
+var secIds=['overview','prose','poetry','novel','figures','quiz'];
+var navLinks=document.querySelectorAll('.nav-link');
+var spy=new IntersectionObserver(function(es){
+  es.forEach(function(e){
+    if(e.isIntersecting){
+      navLinks.forEach(function(l){l.classList.toggle('active',l.getAttribute('href')==='#'+e.target.id);});
+    }
+  });
+},{rootMargin:'-40% 0px -55% 0px'});
+secIds.forEach(function(id){spy.observe(document.getElementById(id));});
+
+/* reveal on scroll */
+var rev=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');rev.unobserve(e.target);}});},{threshold:.12});
+document.querySelectorAll('.reveal').forEach(function(el){rev.observe(el);});
+
+/* quote toggles */
+document.querySelectorAll('.quote-toggle').forEach(function(b){
+  b.addEventListener('click',function(){
+    var c=b.closest('.card');
+    c.classList.toggle('open');
+    b.textContent=c.classList.contains('open')?'收合原文 ▴':'展開原文 ▾';
+  });
+});
+
+/* era timeline */
+document.querySelectorAll('.era-btn').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.era-btn').forEach(function(x){x.classList.remove('active');});
+    document.querySelectorAll('.era-panel').forEach(function(x){x.classList.remove('active');});
+    b.classList.add('active');
+    document.getElementById('era-'+b.dataset.era).classList.add('active');
+  });
+});
+
+/* poetry / ci tabs */
+document.querySelectorAll('.pc-tab').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.pc-tab').forEach(function(x){x.classList.remove('active');});
+    document.querySelectorAll('.pc-panel').forEach(function(x){x.classList.remove('active');});
+    b.classList.add('active');
+    document.getElementById('pc-'+b.dataset.pc).classList.add('active');
+  });
+});
+
+/* ============ 人物速查 ============ */
+var FIGS=[
+{n:"顧炎武",g:"thought",c:"思想家",d:"清初三大儒，提倡「經世致用」、明經致用"},
+{n:"黃宗羲",g:"thought",c:"思想家",d:"清初三大儒，主張文學要有實際用處"},
+{n:"王夫之",g:"thought",c:"思想家",d:"清初三大儒，強調「經世致用」"},
+{n:"金聖歎",g:"thought",c:"批評家",d:"繼承公安派思潮，戲曲、小說批評"},
+{n:"侯方域",g:"prose",c:"三大家",d:"清初散文三大家，文風模仿唐宋八大家"},
+{n:"魏禧",g:"prose",c:"三大家",d:"清初散文三大家"},
+{n:"汪琬",g:"prose",c:"三大家",d:"清初散文三大家，繼承唐宋派"},
+{n:"戴名世",g:"prose",c:"桐城派",d:"桐城派開山"},
+{n:"方苞",g:"prose",c:"桐城派",d:"桐城派代表，「義法說」、澄心無滓"},
+{n:"劉大櫆",g:"prose",c:"桐城派",d:"桐城派代表，「神氣論」、《論文偶記》"},
+{n:"姚鼐",g:"prose",c:"桐城派",d:"「風格論」、《古文辭類纂》、神理氣味格律聲色"},
+{n:"惲敬",g:"prose",c:"陽湖派",d:"陽湖派代表，喜作駢文、桐城旁支"},
+{n:"張惠言",g:"prose",c:"陽湖派",d:"陽湖派代表，亦為常州詞派開風氣者"},
+{n:"曾國藩",g:"prose",c:"湘鄉派",d:"湘鄉派核心，義理詞章經濟考據兼顧，清末古文中興"},
+{n:"張裕釗",g:"prose",c:"湘鄉派",d:"湘鄉派代表，曾門弟子"},
+{n:"吳汝綸",g:"prose",c:"湘鄉派",d:"湘鄉派代表，曾門弟子"},
+{n:"黎庶昌",g:"prose",c:"湘鄉派",d:"湘鄉派代表，曾門弟子"},
+{n:"薛福成",g:"prose",c:"湘鄉派",d:"湘鄉派代表，曾門弟子"},
+{n:"林則徐",g:"prose",c:"侯官派",d:"侯官派代表"},
+{n:"嚴復",g:"prose",c:"侯官派",d:"侯官派代表，翻譯文學"},
+{n:"林紓",g:"prose",c:"侯官派",d:"侯官派代表，翻譯文學"},
+{n:"康有為",g:"prose",c:"維新派",d:"維新派代表，中西思想貫通"},
+{n:"梁啟超",g:"prose",c:"維新派",d:"維新派代表，《新民叢報》體"},
+{n:"陳維崧",g:"prose",c:"駢文",d:"清初駢文大家；亦為陽羨詞派代表"},
+{n:"吳綺",g:"prose",c:"駢文",d:"清初駢文代表"},
+{n:"章藻功",g:"prose",c:"駢文",d:"清初駢文代表"},
+{n:"汪中",g:"prose",c:"駢文",d:"乾嘉駢文八大家"},
+{n:"袁枚",g:"poetry",c:"性靈派",d:"詩主性靈、反對擬古；乾嘉駢文八大家"},
+{n:"孔廣森",g:"prose",c:"駢文",d:"乾嘉駢文八大家"},
+{n:"皮錫瑞",g:"prose",c:"駢文",d:"晚清駢文代表"},
+{n:"王闓運",g:"prose",c:"晚清",d:"晚清駢文代表，亦為晚清詩人"},
+{n:"錢謙益",g:"poetry",c:"詩歌",d:"清初詩壇領袖"},
+{n:"吳偉業",g:"poetry",c:"詩歌",d:"清初詩壇大家"},
+{n:"王士禎",g:"poetry",c:"尊唐",d:"尊唐詩派，又名士禛，號漁洋山人"},
+{n:"施閏章",g:"poetry",c:"尊唐",d:"尊唐詩派"},
+{n:"宋琬",g:"poetry",c:"尊唐",d:"尊唐詩派"},
+{n:"朱彝尊",g:"poetry",c:"尊唐",d:"尊唐詩派；亦為浙西詞派代表"},
+{n:"趙執信",g:"poetry",c:"尊唐",d:"尊唐詩派"},
+{n:"翁方綱",g:"poetry",c:"尊唐",d:"尊唐詩派"},
+{n:"宋犖",g:"poetry",c:"宗宋",d:"宗宋詩派"},
+{n:"查慎行",g:"poetry",c:"宗宋",d:"宗宋詩派"},
+{n:"厲鶚",g:"poetry",c:"宗宋",d:"宗宋詩派；亦屬浙西詞派"},
+{n:"趙翼",g:"poetry",c:"宗宋",d:"宗宋詩派"},
+{n:"鄭板橋",g:"poetry",c:"性靈",d:"性靈詩派（鄭燮）"},
+{n:"黃景仁",g:"poetry",c:"性靈",d:"性靈詩派"},
+{n:"張問陶",g:"poetry",c:"性靈",d:"性靈詩派"},
+{n:"蔣士銓",g:"poetry",c:"乾嘉",d:"乾嘉詩人；雜劇《四絃秋》《臨川夢》"},
+{n:"舒位",g:"poetry",c:"乾嘉",d:"乾嘉、道光詩人"},
+{n:"王曇",g:"poetry",c:"乾嘉",d:"乾嘉、道光詩人"},
+{n:"龔自珍",g:"poetry",c:"乾嘉",d:"乾嘉、道光詩人，開風氣之先"},
+{n:"黃遵憲",g:"poetry",c:"晚清",d:"晚清詩人，詩界革命先聲"},
+{n:"納蘭性德",g:"ci",c:"詞",d:"納蘭容若，清詞名家"},
+{n:"曹貞吉",g:"ci",c:"陽羨",d:"陽羨派"},
+{n:"孫枝蔚",g:"ci",c:"陽羨",d:"陽羨派"},
+{n:"項源祚",g:"ci",c:"浙西",d:"浙西派，另有浙西六大家"},
+{n:"周濟",g:"ci",c:"常州",d:"常州詞派"},
+{n:"金應珹",g:"ci",c:"常州",d:"常州詞派"},
+{n:"金式玉",g:"ci",c:"常州",d:"常州詞派"},
+{n:"鄭掄元",g:"ci",c:"常州",d:"常州詞派"},
+{n:"李漁",g:"drama",c:"戲曲",d:"《閒情偶寄》《十二樓》，反格律、通俗淺顯"},
+{n:"洪昇",g:"drama",c:"傳奇",d:"《長生殿》，「南洪」"},
+{n:"孔尚任",g:"drama",c:"傳奇",d:"《桃花扇》，「北孔」"},
+{n:"蒲松齡",g:"novel",c:"小說",d:"《聊齋誌異》"},
+{n:"吳敬梓",g:"novel",c:"小說",d:"《儒林外史》"},
+{n:"曹雪芹",g:"novel",c:"小說",d:"《紅樓夢》"},
+{n:"李汝珍",g:"novel",c:"小說",d:"《鏡花緣》"},
+{n:"李寶嘉",g:"novel",c:"譴責",d:"《官場現形記》《文明小史》"},
+{n:"吳沃堯",g:"novel",c:"譴責",d:"《二十年目睹之怪現狀》"},
+{n:"劉鶚",g:"novel",c:"譴責",d:"《老殘遊記》"},
+{n:"曾樸",g:"novel",c:"譴責",d:"《孽海花》"}
+];
+var figGroup='all';
+var figGrid=document.getElementById('figGrid'),figInput=document.getElementById('figInput');
+function renderFigs(){
+  var kw=figInput.value.trim().toLowerCase();
+  var list=FIGS.filter(function(f){
+    var okG=(figGroup==='all'||f.g===figGroup);
+    var okK=!kw||f.n.toLowerCase().indexOf(kw)>-1||f.d.toLowerCase().indexOf(kw)>-1||f.c.toLowerCase().indexOf(kw)>-1;
+    return okG&&okK;
+  });
+  if(!list.length){figGrid.innerHTML='<div class="fig-empty">查無此人……請換個關鍵字試試。</div>';return;}
+  figGrid.innerHTML=list.map(function(f){
+    return '<div class="fig-chip"><span class="fn">'+f.n+'</span><span class="fc g-'+f.g+'">'+f.c+'</span><span class="fd">'+f.d+'</span></div>';
+  }).join('');
+}
+figInput.addEventListener('input',renderFigs);
+document.querySelectorAll('.fig-cat').forEach(function(b){
+  b.addEventListener('click',function(){
+    document.querySelectorAll('.fig-cat').forEach(function(x){x.classList.remove('active');});
+    b.classList.add('active');figGroup=b.dataset.g;renderFigs();
+  });
+});
+renderFigs();
+
+/* ============ 選擇測驗 ============ */
+var QUIZ=[
+{q:"清代散文流派中，桐城派的「開山」人物是誰？",o:["方苞","戴名世","姚鼐","曾國藩"],a:1,e:"桐城派以戴名世為開山，方苞、劉大櫆、姚鼐為代表作家。"},
+{q:"桐城派代表著作《古文辭類纂》的編者是？",o:["方苞","劉大櫆","姚鼐","戴名世"],a:2,e:"《古文辭類纂》由姚鼐編纂，是桐城派最重要的古文選本。"},
+{q:"方苞、劉大櫆、姚鼐各有理論主張，方苞提出的是？",o:["神氣論","義法說","風格論","性靈說"],a:1,e:"方苞主「義法說」，劉大櫆主「神氣論」，姚鼐主「風格論」。"},
+{q:"主張「詩主性靈、反對擬古」的清代詩人是？",o:["王士禎","趙翼","袁枚","龔自珍"],a:2,e:"袁枚為性靈詩派代表，主張詩主性靈、反對擬古。"},
+{q:"「南洪北孔」指的是哪兩位傳奇作家？",o:["洪昇與孔尚任","洪昇與孔廣森","李漁與孔尚任","蔣士銓與洪昇"],a:0,e:"洪昇《長生殿》、孔尚任《桃花扇》，並稱「南洪北孔」。"},
+{q:"乾隆五十五年（1790年）發生何事，奠定京劇形成的基礎？",o:["崑曲入京","徽班進京","漢調北傳","秦腔入京"],a:1,e:"1790年「徽班進京」，皮黃與徽調相混，逐漸形成京劇的基礎。"},
+{q:"下列何者「不是」晚清譴責小說？",o:["《官場現形記》","《老殘遊記》","《儒林外史》","《孽海花》"],a:2,e:"《儒林外史》為吳敬梓所作，屬清代前期小說；四大譴責小說為《官場現形記》《二十年目睹之怪現狀》《老殘遊記》《孽海花》。"},
+{q:"劉鶚的譴責小說代表作是？",o:["《二十年目睹之怪現狀》","《老殘遊記》","《官場現形記》","《孽海花》"],a:1,e:"劉鶚《老殘遊記》；李寶嘉《官場現形記》、吳沃堯《二十年目睹之怪現狀》、曾樸《孽海花》。"},
+{q:"以曾國藩為核心、促成「清末古文中興」的流派是？",o:["桐城派","陽湖派","湘鄉派","侯官派"],a:2,e:"湘鄉派繼承桐城文風，範圍擴大、講究用處，代表有曾國藩、張裕釗、吳汝綸、黎庶昌、薛福成。"},
+{q:"下列何者「不是」樸學興起的原因？",o:["文字獄的高壓懷柔政治環境","反對晚明王學的空洞","舊體文學發展已到盡頭","朝廷提倡八股取士"],a:3,e:"樸學興起三大原因：文字獄的政治環境、反對晚明王學空洞、舊體文學已難超越。"},
+{q:"陽湖派的代表作家是？",o:["陳維崧、吳綺","惲敬、張惠言","汪中、孔廣森","皮錫瑞、王闓運"],a:1,e:"陽湖派代表為惲敬、張惠言，喜作駢文、兼取子史雜家，為桐城派旁支。"},
+{q:"常州詞派的代表人物是？",o:["朱彝尊、厲鶚","張惠言、周濟","納蘭性德、陳維崧","曹貞吉、孫枝蔚"],a:1,e:"常州詞派代表：張惠言、周濟、金應珹、金式玉、鄭掄元。"},
+{q:"下列何者屬於「宗宋詩派」？",o:["王士禎","趙執信","查慎行","翁方綱"],a:2,e:"宗宋詩派：宋犖、查慎行、厲鶚、趙翼；王士禎、趙執信、翁方綱屬尊唐詩派。"},
+{q:"作品以翻譯文學為主、終被淘汰於時代潮流之外的流派是？",o:["湘鄉派","維新派","陽湖派","侯官派"],a:3,e:"侯官派（林則徐、嚴復、林紓）不離桐城宗旨，作品多以翻譯文學為主。"}
+];
+var qOrder=[],qi=0,qScore=0,qAnswered=false;
+var elStart=document.getElementById('quizStart'),elRun=document.getElementById('quizRun'),elEnd=document.getElementById('quizEnd');
+var elCount=document.getElementById('quizCount'),elScore=document.getElementById('quizScore'),elProg=document.getElementById('quizProg');
+var elQ=document.getElementById('quizQ'),elOpts=document.getElementById('quizOpts'),elExp=document.getElementById('quizExp'),elNext=document.getElementById('quizNext');
+function startQuiz(){
+  qOrder=shuffle(QUIZ.map(function(_,i){return i;}));
+  qi=0;qScore=0;
+  elStart.classList.add('hidden');elEnd.classList.add('hidden');elRun.classList.remove('hidden');
+  renderQ();
+}
+function renderQ(){
+  qAnswered=false;
+  var q=QUIZ[qOrder[qi]];
+  elCount.textContent=(qi+1)+' / '+qOrder.length;
+  elScore.textContent=qScore;
+  elProg.style.width=(qi/qOrder.length*100)+'%';
+  elQ.textContent=q.q;
+  elExp.classList.add('hidden');elNext.classList.add('hidden');
+  var abc=['甲','乙','丙','丁'];
+  elOpts.innerHTML=q.o.map(function(o,i){
+    return '<button class="quiz-opt" data-i="'+i+'"><span class="abc">'+abc[i]+'</span>'+o+'</button>';
+  }).join('');
+  Array.prototype.forEach.call(elOpts.children,function(btn){
+    btn.addEventListener('click',function(){onOpt(btn);});
+  });
+}
+function onOpt(btn){
+  if(qAnswered)return;
+  qAnswered=true;
+  var q=QUIZ[qOrder[qi]],i=+btn.dataset.i;
+  var opts=elOpts.children;
+  opts[q.a].classList.add('correct');
+  if(i===q.a){qScore++;elScore.textContent=qScore;}
+  else{btn.classList.add('wrong');}
+  for(var k=0;k<opts.length;k++){opts[k].disabled=true;}
+  elExp.textContent='💡 '+q.e;
+  elExp.classList.remove('hidden');
+  elNext.textContent=(qi===qOrder.length-1)?'查看榜單 ▸':'下一題 ▸';
+  elNext.classList.remove('hidden');
+}
+elNext.addEventListener('click',function(){
+  qi++;
+  if(qi>=qOrder.length){finishQuiz();}else{renderQ();}
+});
+function finishQuiz(){
+  elRun.classList.add('hidden');elEnd.classList.remove('hidden');
+  var total=qOrder.length,p=qScore/total;
+  document.getElementById('quizFinal').textContent=qScore+' / '+total;
+  var g,m;
+  if(p===1){g='狀元及第';m='滿分奪魁，學貫古今，殿試第一！';}
+  else if(p>=.85){g='狀元';m='滿腹經綸，點狀元！';}
+  else if(p>=.7){g='進士';m='造詣深厚，金榜題名！';}
+  else if(p>=.55){g='舉人';m='已有根基，再上層樓即可登科！';}
+  else if(p>=.35){g='秀才';m='初窺門徑，勤能補拙！';}
+  else{g='童生';m='路漫漫其修遠兮，回書房再讀一遍講義吧！';}
+  document.getElementById('quizGrade').textContent=g;
+  document.getElementById('quizMsg').textContent=m;
+}
+document.getElementById('quizStartBtn').addEventListener('click',startQuiz);
+document.getElementById('quizRestart').addEventListener('click',startQuiz);
+
+/* ============ 配對遊戲 ============ */
+var MATCH_SETS={
+  works:{pairs:[["蒲松齡","《聊齋誌異》"],["吳敬梓","《儒林外史》"],["曹雪芹","《紅樓夢》"],["李汝珍","《鏡花緣》"],["洪昇","《長生殿》"],["孔尚任","《桃花扇》"],["李寶嘉","《官場現形記》"],["劉鶚","《老殘遊記》"]]},
+  schools:{pairs:[["桐城派","重視義法・《古文辭類纂》"],["陽湖派","喜作駢文・桐城旁支"],["湘鄉派","經世致用・古文中興"],["侯官派","作品多翻譯文學"],["維新派","《新民叢報》體"],["陽羨詞派","陳維崧・曹貞吉・孫枝蔚"],["浙西詞派","朱彝尊・厲鶚"],["常州詞派","張惠言・周濟"]]}
+};
+var mKey='works',mL=null,mR=null,mFound=0,mTries=0,mTotal=0;
+var mLeft=document.getElementById('matchLeft'),mRight=document.getElementById('matchRight'),mStatus=document.getElementById('matchStatus');
+function initMatch(key){
+  mKey=key;
+  document.querySelectorAll('.mset-btn').forEach(function(b){b.classList.toggle('active',b.dataset.set===key);});
+  var pairs=MATCH_SETS[key].pairs;
+  mTotal=pairs.length;mFound=0;mTries=0;mL=null;mR=null;
+  mLeft.innerHTML=shuffle(pairs.map(function(p,i){return {t:p[0],k:i};})).map(function(o){
+    return '<button class="m-item" data-k="'+o.k+'">'+o.t+'</button>';
+  }).join('');
+  mRight.innerHTML=shuffle(pairs.map(function(p,i){return {t:p[1],k:i};})).map(function(o){
+    return '<button class="m-item" data-k="'+o.k+'">'+o.t+'</button>';
+  }).join('');
+  bindMatch(mLeft,'L');bindMatch(mRight,'R');
+  updateMStatus();
+}
+function bindMatch(col,side){
+  Array.prototype.forEach.call(col.children,function(el){
+    el.addEventListener('click',function(){pick(side,el);});
+  });
+}
+function pick(side,el){
+  if(el.classList.contains('matched'))return;
+  if(side==='L'){if(mL)mL.classList.remove('sel');mL=el;}
+  else{if(mR)mR.classList.remove('sel');mR=el;}
+  el.classList.add('sel');
+  if(mL&&mR){
+    mTries++;
+    var a=mL,b=mR;mL=null;mR=null;
+    if(a.dataset.k===b.dataset.k){
+      a.classList.remove('sel');b.classList.remove('sel');
+      a.classList.add('matched');b.classList.add('matched');
+      mFound++;
+      if(mFound===mTotal){
+        mStatus.textContent='🎉 全部配對完成！共嘗試 '+mTries+' 次。';
+        mStatus.classList.add('win');
+      }
+    }else{
+      a.classList.add('shake');b.classList.add('shake');
+      setTimeout(function(){a.classList.remove('shake','sel');b.classList.remove('shake','sel');},460);
+    }
+    updateMStatus();
+  }
+}
+function updateMStatus(){
+  if(mFound===mTotal&&mTotal>0)return;
+  mStatus.classList.remove('win');
+  mStatus.textContent='已配對 '+mFound+' / '+mTotal+'・嘗試 '+mTries+' 次';
+}
+document.querySelectorAll('.mset-btn').forEach(function(b){
+  b.addEventListener('click',function(){initMatch(b.dataset.set);});
+});
+document.getElementById('matchReset').addEventListener('click',function(){initMatch(mKey);});
+initMatch('works');
+</script>
+</body>
+</html>
